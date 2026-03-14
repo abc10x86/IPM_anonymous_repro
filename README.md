@@ -1,6 +1,6 @@
-# Anonymous Reproducibility Package
+# Frequency Helps, Structure Hurts: Diagnosing LLM Factual Recall Through Knowledge-Graph Schema Patterns
 
-This repository contains the anonymized code and released model outputs for the study on closed-book factual recall in large language models using schema-level question answering derived from a knowledge graph.
+This repository contains the anonymized code and released model outputs for the study "Frequency Helps, Structure Hurts: Diagnosing LLM Factual Recall Through Knowledge-Graph Schema Patterns" on closed-book factual recall in large language models using schema-level question answering derived from a knowledge graph.
 
 The current paper version uses a set-aware primary validation rule:
 
