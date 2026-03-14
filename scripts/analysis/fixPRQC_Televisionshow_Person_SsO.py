@@ -1,0 +1,15 @@
+OS_CARD_STATS = {
+    "starring": (41, 2, 1),
+    "director": (69, 3, 1),
+    "executiveProducer": (156, 3, 1),
+    "presenter": (33, 2, 1),
+    "creator": (78, 2, 1),
+    "voice": (145, 3, 1),
+    "producer": (64, 2, 1),
+    "author": (20, 2, 1),
+    "composer": (101, 3, 1),
+    "narrator": (25, 2, 1),
+    "showJudge": (10, 2, 1),
+    "creativeDirector": (64, 3, 1),
+    "storyEditor": (1, 1, 1),
+}

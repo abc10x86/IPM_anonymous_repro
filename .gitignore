@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+.mplcache/
+outputs/
+Result per pattern PRIMARY_VALIDATED_BERTSET/
+analysis_out_entity_validation/relabel_summary.json
+analysis_out_entity_validation/bertscore_pair_cache_full.csv

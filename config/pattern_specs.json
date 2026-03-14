@@ -1,0 +1,465 @@
+{
+  "Book_Writer": {
+    "subject_type": "http://dbpedia.org/ontology/Book",
+    "object_type": "http://dbpedia.org/ontology/Writer",
+    "exclude_predicates_for_paper": [],
+    "pair_query_index_in_slices": {
+      "SOs": 0,
+      "SsO": 0
+    },
+    "templates": {
+      "SOs": {
+        "singular": {
+          "author": "Who is the author of the book \"{query}\"?",
+          "illustrator": "Who illustrated the book \"{query}\"?",
+          "coverArtist": "Who created the cover art for the book \"{query}\"?",
+          "translator": "Who translated the book \"{query}\"?",
+          "publisher": "Which writer published the book \"{query}\"?"
+        },
+        "plural": {
+          "author": "Who are the authors of the book \"{query}\"?",
+          "illustrator": "Who are the illustrators of the book \"{query}\"?",
+          "coverArtist": "Who are the cover artists of the book \"{query}\"?",
+          "translator": "Who are the translators of the book \"{query}\"?",
+          "publisher": "Which writers published the book \"{query}\"?"
+        }
+      },
+      "SsO": {
+        "singular": {
+          "author": "What book has {query} written?",
+          "illustrator": "What book has {query} illustrated?",
+          "coverArtist": "What book has {query} as the cover artist?",
+          "translator": "What book has {query} translated?",
+          "publisher": "What book has as publisher {query}?"
+        },
+        "plural": {
+          "author": "What books has {query} written?",
+          "illustrator": "What books has {query} illustrated?",
+          "coverArtist": "What books has {query} created the cover art for?",
+          "translator": "What books has {query} translated?",
+          "publisher": "What books have as publisher {query}?"
+        }
+      }
+    },
+    "predicates": {
+      "author": {
+        "sup": 19810
+      },
+      "coverArtist": {
+        "sup": 294
+      },
+      "illustrator": {
+        "sup": 369
+      },
+      "publisher": {
+        "sup": 41
+      },
+      "translator": {
+        "sup": 184
+      }
+    }
+  },
+  "Building_Person": {
+    "subject_type": "http://dbpedia.org/ontology/Building",
+    "object_type": "http://dbpedia.org/ontology/Person",
+    "exclude_predicates_for_paper": [],
+    "pair_query_index_in_slices": {
+      "SOs": 0,
+      "SsO": 0
+    },
+    "templates": {
+      "SOs": {
+        "singular": {
+          "architect": "Who is the architect of the building \"{query}\"?",
+          "owner": "Who is the owner of the building \"{query}\"?"
+        },
+        "plural": {
+          "architect": "Who are the architects of the building \"{query}\"?",
+          "owner": "Who are the owners of the building \"{query}\"?"
+        }
+      },
+      "SsO": {
+        "singular": {
+          "architect": "What building has as architect \"{query}\"?",
+          "owner": "What building has as owner \"{query}\"?"
+        },
+        "plural": {
+          "architect": "What buildings have as architect \"{query}\"?",
+          "owner": "What buildings have as owner \"{query}\"?"
+        }
+      }
+    },
+    "predicates": {
+      "architect": {
+        "sup": 1240
+      },
+      "owner": {
+        "sup": 1102
+      }
+    }
+  },
+  "Person_Country": {
+    "subject_type": "http://dbpedia.org/ontology/Person",
+    "object_type": "http://dbpedia.org/ontology/Country",
+    "exclude_predicates_for_paper": [
+      "nationality",
+      "citizenship",
+      "residence",
+      "country"
+    ],
+    "pair_query_index_in_slices": {
+      "SOs": 0,
+      "SsO": 1
+    },
+    "templates": {
+      "SOs": {
+        "singular": {
+          "birthPlace": "In which country was \"{query}\" born?",
+          "deathPlace": "In which country did \"{query}\" die?",
+          "nationality": "What is \"{query}\"'s country of nationality?",
+          "stateOfOrigin": "In which country is \"{query}\"'s state or province of origin?",
+          "residence": "In which country does or did \"{query}\" reside?",
+          "country": "In which country is \"{query}\" located?",
+          "citizenship": "Of which country is \"{query}\" a citizen?",
+          "restingPlace": "In which country is \"{query}\"'s resting place located?",
+          "hometown": "In which country is \"{query}\"'s hometown?",
+          "ethnicity": "In which country is \"{query}\"'s ethnicity primarily associated?",
+          "bodyDiscovered": "In which country was \"{query}\"'s body discovered?"
+        },
+        "plural": {
+          "birthPlace": "In which countries was \"{query}\" born?",
+          "deathPlace": "In which countries did \"{query}\" die?",
+          "nationality": "What are \"{query}\"'s countries of nationality?",
+          "stateOfOrigin": "In which countries is \"{query}\"'s state or province of origin?",
+          "residence": "In which countries does or did \"{query}\" reside?",
+          "country": "In which country is \"{query}\" located?",
+          "citizenship": "Of which countries is \"{query}\" a citizen?",
+          "restingPlace": "In which country is \"{query}\"'s resting place located?",
+          "hometown": "In which countries are \"{query}\"'s hometowns?",
+          "ethnicity": "In which countries is \"{query}\"'s ethnicity primarily associated?",
+          "bodyDiscovered": "In which country was \"{query}\"'s body discovered?"
+        }
+      },
+      "SsO": {
+        "singular": {
+          "birthPlace": "Who was born in \"{query}\"?",
+          "deathPlace": "Who died in \"{query}\"?",
+          "nationality": "Who is a national of \"{query}\"?",
+          "stateOfOrigin": "Which person has a state or province of origin in \"{query}\"?",
+          "residence": "Who resides or resided in \"{query}\"?",
+          "country": "Which people are located in \"{query}\"?",
+          "citizenship": "Who is a citizen of \"{query}\"?",
+          "restingPlace": "Whose resting place is in \"{query}\"?",
+          "hometown": "Whose hometown is in \"{query}\"?",
+          "ethnicity": "Whose ethnicity is primarily associated with \"{query}\"?",
+          "bodyDiscovered": "Whose body was discovered in \"{query}\"?"
+        },
+        "plural": {
+          "birthPlace": "Which people were born in \"{query}\"?",
+          "deathPlace": "Which people died in \"{query}\"?",
+          "nationality": "Who are nationals of \"{query}\"?",
+          "stateOfOrigin": "Which people have a state or province of origin in \"{query}\"?",
+          "residence": "Which people reside or resided in \"{query}\"?",
+          "country": "Which people are located in \"{query}\"?",
+          "citizenship": "Who are citizens of \"{query}\"?",
+          "restingPlace": "Whose resting places are in \"{query}\"?",
+          "hometown": "Whose hometowns are in \"{query}\"?",
+          "ethnicity": "Whose ethnicity is primarily associated with \"{query}\"?",
+          "bodyDiscovered": "Whose bodies were discovered in \"{query}\"?"
+        }
+      }
+    },
+    "predicates": {
+      "birthPlace": {
+        "sup": 148556
+      },
+      "bodyDiscovered": {
+        "sup": 23
+      },
+      "citizenship": {
+        "sup": 1894
+      },
+      "country": {
+        "sup": 3116
+      },
+      "deathPlace": {
+        "sup": 43065
+      },
+      "ethnicity": {
+        "sup": 166
+      },
+      "hometown": {
+        "sup": 343
+      },
+      "nationality": {
+        "sup": 24496
+      },
+      "residence": {
+        "sup": 3734
+      },
+      "restingPlace": {
+        "sup": 362
+      },
+      "stateOfOrigin": {
+        "sup": 16556
+      }
+    }
+  },
+  "Song_Person": {
+    "subject_type": "http://dbpedia.org/ontology/Song",
+    "object_type": "http://dbpedia.org/ontology/Person",
+    "exclude_predicates_for_paper": [],
+    "pair_query_index_in_slices": {
+      "SOs": 0,
+      "SsO": 0
+    },
+    "templates": {
+      "SOs": {
+        "singular": {
+          "writer": "Who is the writer of the song \"{query}\"?",
+          "artist": "Who is the artist of the song \"{query}\"?",
+          "producer": "Who is the producer of the song \"{query}\"?",
+          "composer": "Who is the composer of the song \"{query}\"?",
+          "lyrics": "Who is the writer of the lyrics of the song \"{query}\"?"
+        },
+        "plural": {
+          "writer": "Who are the writers of the song \"{query}\"?",
+          "artist": "Who are the artists of the song \"{query}\"?",
+          "producer": "Who are the producers of the song \"{query}\"?",
+          "composer": "Who are the composers of the song \"{query}\"?",
+          "lyrics": "Who are the writers of the lyrics of the song \"{query}\"?"
+        }
+      },
+      "SsO": {
+        "singular": {
+          "writer": "What song was written by \"{query}\"?",
+          "artist": "What song was performed by \"{query}\"?",
+          "producer": "What song was produced by \"{query}\"?",
+          "composer": "What song was composed by \"{query}\"?",
+          "lyrics": "For which song did \"{query}\" write the lyrics?"
+        },
+        "plural": {
+          "writer": "What songs were written by \"{query}\"?",
+          "artist": "What songs were performed by \"{query}\"?",
+          "producer": "What songs were produced by \"{query}\"?",
+          "composer": "What songs were composed by \"{query}\"?",
+          "lyrics": "For which songs did \"{query}\" write the lyrics?"
+        }
+      }
+    },
+    "predicates": {
+      "artist": {
+        "sup": 1102
+      },
+      "composer": {
+        "sup": 291
+      },
+      "lyrics": {
+        "sup": 146
+      },
+      "producer": {
+        "sup": 906
+      },
+      "writer": {
+        "sup": 1240
+      }
+    }
+  },
+  "Televisionshow_Person": {
+    "subject_type": "http://dbpedia.org/ontology/TelevisionShow",
+    "object_type": "http://dbpedia.org/ontology/Person",
+    "exclude_predicates_for_paper": [],
+    "pair_query_index_in_slices": {
+      "SOs": 0,
+      "SsO": 0
+    },
+    "templates": {
+      "SOs": {
+        "singular": {
+          "starring": "Who is the person starring at the televisionshow \"{query}\"?",
+          "director": "Who is the director of the televisionshow \"{query}\"?",
+          "executiveProducer": "Who is the executive producer of the televisionshow \"{query}\"?",
+          "presenter": "Who is the presenter of the televisionshow \"{query}\"?",
+          "creator": "Who is the creator of the televisionshow \"{query}\"?",
+          "voice": "Whose voice is in the televisionshow \"{query}\"?",
+          "producer": "Who is the producer of the televisionshow \"{query}\"?",
+          "author": "Who is the author of the televisionshow \"{query}\"?",
+          "composer": "Who is the composer of the televisionshow \"{query}\"?",
+          "narrator": "Who is the narrator of the televisionshow \"{query}\"?",
+          "showJudge": "Who is the show judge of the televisionshow \"{query}\"?",
+          "creativeDirector": "Who is the creative director of the televisionshow \"{query}\"?",
+          "storyEditor": "Who is the story editor of the televisionshow \"{query}\"?"
+        },
+        "plural": {
+          "starring": "Who are the people starring at the televisionshow \"{query}\"?",
+          "director": "Who are the directors of the televisionshow \"{query}\"?",
+          "executiveProducer": "Who are the executive producers of the televisionshow \"{query}\"?",
+          "presenter": "Who are the presenters of the televisionshow \"{query}\"?",
+          "creator": "Who are the creators of the televisionshow \"{query}\"?",
+          "voice": "Whose voices are in the televisionshow \"{query}\"?",
+          "producer": "Who are the producers of the televisionshow \"{query}\"?",
+          "author": "Who are the authors of the televisionshow \"{query}\"?",
+          "composer": "Who are the composers of the televisionshow \"{query}\"?",
+          "narrator": "Who are the narrators of the televisionshow \"{query}\"?",
+          "showJudge": "Who are the show judges of the televisionshow \"{query}\"?",
+          "creativeDirector": "Who are the creative directors of the televisionshow \"{query}\"?",
+          "storyEditor": "Who are the story editors of the televisionshow \"{query}\"?"
+        }
+      },
+      "SsO": {
+        "singular": {
+          "starring": "What television show did {query} star in?",
+          "director": "What television show did {query} direct?",
+          "executiveProducer": "What television show did {query} executive produce?",
+          "presenter": "What television show did {query} present?",
+          "creator": "What television show did {query} create?",
+          "voice": "What television show did {query} provide voice work for?",
+          "producer": "What television show did {query} produce?",
+          "author": "What television show did {query} author?",
+          "composer": "What television show did {query} compose music for?",
+          "narrator": "What television show did {query} narrate?",
+          "showJudge": "What television show did {query} judge?",
+          "creativeDirector": "What television show did {query} serve as creative director for?",
+          "storyEditor": "What television show did {query} edit the story for?"
+        },
+        "plural": {
+          "starring": "What television shows did {query} star in?",
+          "director": "What television shows did {query} direct?",
+          "executiveProducer": "What television shows did {query} executive produce?",
+          "presenter": "What television shows did {query} present?",
+          "creator": "What television shows did {query} create?",
+          "voice": "What television shows did {query} provide voice work for?",
+          "producer": "What television shows did {query} produce?",
+          "author": "What television shows did {query} author?",
+          "composer": "What television shows did {query} compose music for?",
+          "narrator": "What television shows did {query} narrate?",
+          "showJudge": "What television shows did {query} judge?",
+          "creativeDirector": "What television shows did {query} serve as creative director for?",
+          "storyEditor": "What television shows did {query} edit the story for?"
+        }
+      }
+    },
+    "predicates": {
+      "author": {
+        "sup": 4612
+      },
+      "composer": {
+        "sup": 2771
+      },
+      "creativeDirector": {
+        "sup": 192
+      },
+      "creator": {
+        "sup": 6755
+      },
+      "director": {
+        "sup": 8321
+      },
+      "executiveProducer": {
+        "sup": 7193
+      },
+      "narrator": {
+        "sup": 1897
+      },
+      "presenter": {
+        "sup": 6955
+      },
+      "producer": {
+        "sup": 4764
+      },
+      "showJudge": {
+        "sup": 886
+      },
+      "starring": {
+        "sup": 60547
+      },
+      "storyEditor": {
+        "sup": 27
+      },
+      "voice": {
+        "sup": 6364
+      }
+    }
+  },
+  "VideoGame_Company": {
+    "subject_type": "http://dbpedia.org/ontology/VideoGame",
+    "object_type": "http://dbpedia.org/ontology/Company",
+    "exclude_predicates_for_paper": [],
+    "pair_query_index_in_slices": {
+      "SOs": 0,
+      "SsO": 1
+    },
+    "templates": {
+      "SOs": {
+        "singular": {
+          "publisher": "Which company published the video game \"{query}\"?",
+          "developer": "Which company developed the video game \"{query}\"?",
+          "distributor": "Which company distributed the video game \"{query}\"?",
+          "gameEngine": "Which game engine is used by the video game \"{query}\"?",
+          "computingPlatform": "On which platform is the video game \"{query}\" available?",
+          "designer": "Which company designed the video game \"{query}\"?",
+          "producer": "Which company produced the video game \"{query}\"?",
+          "composer": "Which company composed the music for the video game \"{query}\"?"
+        },
+        "plural": {
+          "publisher": "Which companies published the video game \"{query}\"?",
+          "developer": "Which companies developed the video game \"{query}\"?",
+          "distributor": "Which companies distributed the video game \"{query}\"?",
+          "gameEngine": "Which game engine is used by the video game \"{query}\"?",
+          "computingPlatform": "On which platforms is the video game \"{query}\" available?",
+          "designer": "Which companies designed the video game \"{query}\"?",
+          "producer": "Which company produced the video game \"{query}\"?",
+          "composer": "Which company composed the music for the video game \"{query}\"?"
+        }
+      },
+      "SsO": {
+        "singular": {
+          "publisher": "Which video game was published by \"{query}\"?",
+          "developer": "Which video game was developed by \"{query}\"?",
+          "distributor": "Which video game was distributed by \"{query}\"?",
+          "gameEngine": "Which video game uses the game engine \"{query}\"?",
+          "computingPlatform": "Which video game is available on the computing platform \"{query}\"?",
+          "designer": "Which video game was designed by \"{query}\"?",
+          "producer": "Which video game was produced by \"{query}\"?",
+          "composer": "Which video game had its music composed by \"{query}\"?"
+        },
+        "plural": {
+          "publisher": "Which video games were published by \"{query}\"?",
+          "developer": "Which video games were developed by \"{query}\"?",
+          "distributor": "Which video games were distributed by \"{query}\"?",
+          "gameEngine": "Which video games use the game engine \"{query}\"?",
+          "computingPlatform": "Which video games are available on the computing platform \"{query}\"?",
+          "designer": "Which video games were designed by \"{query}\"?",
+          "producer": "Which video games were produced by \"{query}\"?",
+          "composer": "Which video games had their music composed by \"{query}\"?"
+        }
+      }
+    },
+    "predicates": {
+      "composer": {
+        "sup": 9
+      },
+      "computingPlatform": {
+        "sup": 192
+      },
+      "designer": {
+        "sup": 153
+      },
+      "developer": {
+        "sup": 15985
+      },
+      "distributor": {
+        "sup": 1430
+      },
+      "gameEngine": {
+        "sup": 214
+      },
+      "producer": {
+        "sup": 29
+      },
+      "publisher": {
+        "sup": 16407
+      }
+    }
+  }
+}
